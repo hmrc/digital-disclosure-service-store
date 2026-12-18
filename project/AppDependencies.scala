@@ -3,8 +3,8 @@ import sbt._
 object AppDependencies {
 
   private val playVersion = "play-30"
-  private val bootstrapVersion = "10.8.0"
-  private val hmrcMongoVersion = "2.14.0"
+  private val bootstrapVersion = "10.10.0"
+  private val hmrcMongoVersion = "2.15.0"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc"            %% s"bootstrap-backend-$playVersion"    % bootstrapVersion exclude("org.apache.commons", "commons-lang3"),
@@ -12,9 +12,6 @@ object AppDependencies {
     "uk.gov.hmrc"            %% s"internal-auth-client-$playVersion" % "4.4.0",
     "uk.gov.hmrc"            %% s"crypto-json-$playVersion"          % "8.4.0",
     "org.apache.commons"    % "commons-lang3"                          % "3.18.0",
-    "ch.qos.logback"        % "logback-core"                           % "1.5.27",
-    "ch.qos.logback"        % "logback-classic"                        % "1.5.27",
-    "at.yawk.lz4"           %  "lz4-java"                              % "1.10.3",
   )
 
   val test: Seq[ModuleID] = Seq(

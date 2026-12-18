@@ -17,6 +17,7 @@ lazy val microservice = Project("digital-disclosure-service-store", file("."))
     scalaVersion        := "3.3.7",
     libraryDependencies ++= AppDependencies.compile ++ AppDependencies.test,
     excludeDependencies += ExclusionRule("org.lz4", "lz4-java"),
+    excludeDependencies += ExclusionRule("com.rabbitmq", "amqp-client"),
     libraryDependencySchemes ++= Seq(
       "org.scala-lang.modules" %% "scala-xml" % VersionScheme.Always,
     ),
